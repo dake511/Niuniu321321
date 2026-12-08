@@ -1,0 +1,125 @@
+{
+  "sites": [
+    {
+      "key": "jueson",
+      "name": "豆瓣首页",
+      "type": 3,
+      "api": "https://xoox.niuniuniu5201212.workers.dev/tvbox/cat-sources-28/jueson.js",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "indexs": 1
+    },
+    {
+      "key": "4kmp",
+      "name": "4KMP",
+      "type": 3,
+      "api": "https://xoox.niuniuniu5201212.workers.dev/tvbox/cat-sources-28/4kmp.js",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "diduan",
+      "name": "低端影视",
+      "type": 3,
+      "api": "https://xoox.niuniuniu5201212.workers.dev/tvbox/cat-sources-28/diduan.js",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "keke",
+      "name": "可可影视",
+      "type": 3,
+      "api": "https://xoox.niuniuniu5201212.workers.dev/tvbox/cat-sources-28/keke.js",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_juzong",
+      "name": "剧踪",
+      "type": 3,
+      "api": "https://xoox.niuniuniu5201212.workers.dev/tvbox/cat-sources-28/py_juzong.js",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_pianku4k",
+      "name": "片库",
+      "type": 3,
+      "api": "https://xoox.niuniuniu5201212.workers.dev/tvbox/cat-sources-28/py_pianku4k.js",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_dsystv",
+      "name": "袋鼠影视",
+      "type": 3,
+      "api": "https://xoox.niuniuniu5201212.workers.dev/tvbox/cat-sources-28/py_dsystv.js",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_yangguang",
+      "name": "阳光影视",
+      "type": 3,
+      "api": "https://xoox.niuniuniu5201212.workers.dev/tvbox/cat-sources-28/py_yangguang.js",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_saohuo",
+      "name": "骚火影视",
+      "type": 3,
+      "api": "https://xoox.niuniuniu5201212.workers.dev/tvbox/cat-sources-28/py_saohuo.js",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_fqdm",
+      "name": "番茄动漫",
+      "type": 3,
+      "api": "https://xoox.niuniuniu5201212.workers.dev/tvbox/cat-sources-28/py_fqdm.js",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_qiyoudy",
+      "name": "奇优影视",
+      "type": 3,
+      "api": "https://xoox.niuniuniu5201212.workers.dev/tvbox/cat-sources-28/py_qiyoudy.js",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xiaopingguo",
+      "name": "水果",
+      "type": 3,
+      "api": "https://xoox.niuniuniu5201212.workers.dev/tvbox/cat-sources-28/xiaopingguo.js",
+      "ext": {},
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ]
+}
