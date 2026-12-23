@@ -32,16 +32,6 @@
       "type": 3
     },
     {
-      "api": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/yingtan.py",
-      "ext": {},
-      "filterable": 1,
-      "key": "yingtan",
-      "name": "影探4K",
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3
-    },
-    {
       "api": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/dongpian.py",
       "ext": {},
       "filterable": 1,
@@ -212,15 +202,6 @@
       "name": "小哩4K测试",
       "type": 3,
       "api": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/bl.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "多多",
-      "name": "多多4K线路",
-      "type": 3,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/dd.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
