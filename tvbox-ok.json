@@ -1111,5 +1111,5 @@
       }
     }
   ],
-  "spider": "https://raw.githack.com/Niuniu321321/tvbox/main/spider.jar;md5;8e8021bdee58307a27d4a74dfe910570"
+  "spider": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/spider.jar;md5;8e8021bdee58307a27d4a74dfe910570"
 }
